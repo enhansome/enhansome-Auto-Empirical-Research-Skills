@@ -15,11 +15,11 @@
             "id": 1026640764,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T15:18:19Z",
+            "last_commit": "2026-11-28T17:48:53Z",
             "open_issues": 1,
             "owner": "brycewang-stanford",
             "repo": "StatsPAI",
-            "stars": 388,
+            "stars": 389,
             "topics": [
               "agent-native",
               "ai-agents",
@@ -57,11 +57,11 @@
             "id": 1026640764,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T15:18:19Z",
+            "last_commit": "2026-11-28T17:48:53Z",
             "open_issues": 1,
             "owner": "brycewang-stanford",
             "repo": "StatsPAI",
-            "stars": 388,
+            "stars": 389,
             "topics": [
               "agent-native",
               "ai-agents",
@@ -105,11 +105,11 @@
             "id": 1026640764,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T15:18:19Z",
+            "last_commit": "2026-11-28T17:48:53Z",
             "open_issues": 1,
             "owner": "brycewang-stanford",
             "repo": "StatsPAI",
-            "stars": 388,
+            "stars": 389,
             "topics": [
               "agent-native",
               "ai-agents",
@@ -196,10 +196,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-23T09:18:27Z",
-            "open_issues": 102,
+            "open_issues": 103,
             "owner": "K-Dense-AI",
             "repo": "scientific-agent-skills",
-            "stars": 58782,
+            "stars": 58924,
             "topics": [
               "agent-skills",
               "ai-scientist",
@@ -238,7 +238,7 @@
             "open_issues": 11,
             "owner": "K-Dense-AI",
             "repo": "claude-scientific-writer",
-            "stars": 2614,
+            "stars": 2615,
             "topics": [
               "ai-agents",
               "anthropic",
@@ -308,7 +308,7 @@
             "open_issues": 28,
             "owner": "Orchestra-Research",
             "repo": "AI-Research-SKILLs",
-            "stars": 14887,
+            "stars": 14906,
             "topics": [
               "ai",
               "ai-research",
@@ -340,11 +340,11 @@
             "id": 1157286147,
             "language": "TeX",
             "license": null,
-            "last_commit": "2026-11-28T09:39:15Z",
+            "last_commit": "2026-11-29T09:41:36Z",
             "open_issues": 2,
             "owner": "ndpvt-web",
             "repo": "latex-document-skill",
-            "stars": 850,
+            "stars": 853,
             "topics": [
               "academic",
               "ai",
@@ -444,7 +444,7 @@
             "open_issues": 1,
             "owner": "pedrohcgs",
             "repo": "claude-code-my-workflow",
-            "stars": 1742,
+            "stars": 1745,
             "topics": [
               "academic-writing",
               "agent-skills",
@@ -694,7 +694,7 @@
             "open_issues": 1,
             "owner": "Learning-Bayesian-Statistics",
             "repo": "baygent-skills",
-            "stars": 192,
+            "stars": 193,
             "topics": []
           },
           "first_seen": "2026-08-28T18:51:17.312Z"
@@ -715,7 +715,7 @@
             "open_issues": 54,
             "owner": "Imbad0202",
             "repo": "academic-research-skills",
-            "stars": 58921,
+            "stars": 59006,
             "topics": [
               "academic-pipeline",
               "academic-writing",
@@ -926,7 +926,7 @@
             "open_issues": 0,
             "owner": "Galaxy-Dawn",
             "repo": "claude-scholar",
-            "stars": 6124,
+            "stars": 6127,
             "topics": [
               "academic-research",
               "ai-agents",
@@ -1086,8 +1086,8 @@
             "id": 568100553,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T10:41:24Z",
-            "open_issues": 277,
+            "last_commit": "2026-11-29T15:39:19Z",
+            "open_issues": 268,
             "owner": "py-econometrics",
             "repo": "pyfixest",
             "stars": 370,
@@ -1136,7 +1136,7 @@
             "open_issues": 77,
             "owner": "wanshuiyin",
             "repo": "Auto-claude-code-research-in-sleep",
-            "stars": 20047,
+            "stars": 20096,
             "topics": [
               "ai-research",
               "ai-tools",
@@ -1178,7 +1178,7 @@
             "open_issues": 0,
             "owner": "wentorai",
             "repo": "research-plugins",
-            "stars": 322,
+            "stars": 323,
             "topics": []
           },
           "first_seen": "2026-08-28T18:51:17.312Z"
@@ -1220,7 +1220,7 @@
             "open_issues": 4,
             "owner": "stephenturner",
             "repo": "skill-deslop",
-            "stars": 451,
+            "stars": 450,
             "topics": []
           },
           "first_seen": "2026-08-28T18:51:17.312Z"
@@ -1241,7 +1241,7 @@
             "open_issues": 59,
             "owner": "hardikpandya",
             "repo": "stop-slop",
-            "stars": 19275,
+            "stars": 19301,
             "topics": []
           },
           "first_seen": "2026-08-28T18:51:17.312Z"
@@ -1258,11 +1258,11 @@
             "id": 1174224707,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-24T23:58:06Z",
-            "open_issues": 19,
+            "last_commit": "2026-11-29T12:21:35Z",
+            "open_issues": 30,
             "owner": "conorbronsdon",
             "repo": "avoid-ai-writing",
-            "stars": 6402,
+            "stars": 6417,
             "topics": [
               "ai-writing",
               "claude",
@@ -1371,8 +1371,8 @@
             "id": 539537904,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T07:24:38Z",
-            "open_issues": 189,
+            "last_commit": "2026-11-28T23:28:50Z",
+            "open_issues": 188,
             "owner": "pymc-labs",
             "repo": "CausalPy",
             "stars": 1218,
@@ -1503,7 +1503,7 @@
             "open_issues": 0,
             "owner": "hanlulong",
             "repo": "econ-writing-skill",
-            "stars": 757,
+            "stars": 759,
             "topics": [
               "academic-writing",
               "agent-skills",
@@ -1529,11 +1529,11 @@
             "id": 581872397,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T01:22:23Z",
-            "open_issues": 20,
+            "last_commit": "2026-11-29T01:02:22Z",
+            "open_issues": 24,
             "owner": "dgunning",
             "repo": "edgartools",
-            "stars": 2890,
+            "stars": 2892,
             "topics": [
               "10-k",
               "10-q",
@@ -1854,7 +1854,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T15:42:32.113Z",
+    "last_updated": "2026-11-29T15:43:37.413Z",
     "original_repository_info": {
       "archived": false,
       "description": "🔬 A curated collection of 23,000+ agent skills for empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖8大社会科学学科的实证研究。CoPaper.AI 20分钟完成一篇可复现的规范实证论文，并支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP.",
@@ -1866,7 +1866,7 @@
       "open_issues": 2,
       "owner": "brycewang-stanford",
       "repo": "Auto-Empirical-Research-Skills",
-      "stars": 5189,
+      "stars": 5197,
       "topics": [
         "academic-research",
         "agent-skills",
