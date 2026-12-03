@@ -15,17 +15,16 @@
             "id": 1026640764,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-30T06:44:04Z",
+            "last_commit": "2026-12-02T20:34:49Z",
             "open_issues": 0,
             "owner": "brycewang-stanford",
             "repo": "StatsPAI",
-            "stars": 393,
+            "stars": 395,
             "topics": [
               "agent-native",
               "ai-agents",
               "causal-discovery",
               "causal-inference",
-              "data-science",
               "difference-in-differences",
               "double-machine-learning",
               "econometrics",
@@ -39,6 +38,7 @@
               "rstats",
               "stata",
               "statistics",
+              "statspai",
               "synthetic-control",
               "treatment-effects"
             ]
@@ -57,17 +57,16 @@
             "id": 1026640764,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-30T06:44:04Z",
+            "last_commit": "2026-12-02T20:34:49Z",
             "open_issues": 0,
             "owner": "brycewang-stanford",
             "repo": "StatsPAI",
-            "stars": 393,
+            "stars": 395,
             "topics": [
               "agent-native",
               "ai-agents",
               "causal-discovery",
               "causal-inference",
-              "data-science",
               "difference-in-differences",
               "double-machine-learning",
               "econometrics",
@@ -81,6 +80,7 @@
               "rstats",
               "stata",
               "statistics",
+              "statspai",
               "synthetic-control",
               "treatment-effects"
             ]
@@ -96,7 +96,7 @@
         {
           "node_type": "item",
           "title": "brycewang-stanford/StatsPAI",
-          "description": "StatsPAI 🔥 因果引擎 · Agent-native Python DSL： 一行跑闭环（DID/RD/IV/SCM/DML，900+ 函数） →",
+          "description": "StatsPAI 🔥 因果引擎 · Agent-native Python DSL： 一行跑闭环（DID/RD/IV/SCM/DML，1,600+ 函数） →",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -105,17 +105,16 @@
             "id": 1026640764,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-30T06:44:04Z",
+            "last_commit": "2026-12-02T20:34:49Z",
             "open_issues": 0,
             "owner": "brycewang-stanford",
             "repo": "StatsPAI",
-            "stars": 393,
+            "stars": 395,
             "topics": [
               "agent-native",
               "ai-agents",
               "causal-discovery",
               "causal-inference",
-              "data-science",
               "difference-in-differences",
               "double-machine-learning",
               "econometrics",
@@ -129,6 +128,7 @@
               "rstats",
               "stata",
               "statistics",
+              "statspai",
               "synthetic-control",
               "treatment-effects"
             ]
@@ -196,10 +196,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-30T09:18:39Z",
-            "open_issues": 103,
+            "open_issues": 104,
             "owner": "K-Dense-AI",
             "repo": "scientific-agent-skills",
-            "stars": 59204,
+            "stars": 59388,
             "topics": [
               "agent-skills",
               "ai-scientist",
@@ -238,7 +238,7 @@
             "open_issues": 11,
             "owner": "K-Dense-AI",
             "repo": "claude-scientific-writer",
-            "stars": 2619,
+            "stars": 2620,
             "topics": [
               "ai-agents",
               "anthropic",
@@ -308,7 +308,7 @@
             "open_issues": 28,
             "owner": "Orchestra-Research",
             "repo": "AI-Research-SKILLs",
-            "stars": 14963,
+            "stars": 14990,
             "topics": [
               "ai",
               "ai-research",
@@ -340,11 +340,11 @@
             "id": 1157286147,
             "language": "TeX",
             "license": null,
-            "last_commit": "2026-12-01T18:23:24Z",
+            "last_commit": "2026-12-02T23:38:23Z",
             "open_issues": 2,
             "owner": "ndpvt-web",
             "repo": "latex-document-skill",
-            "stars": 855,
+            "stars": 859,
             "topics": [
               "academic",
               "ai",
@@ -381,7 +381,7 @@
             "open_issues": 6,
             "owner": "meleantonio",
             "repo": "awesome-econ-ai-stuff",
-            "stars": 688,
+            "stars": 689,
             "topics": []
           },
           "first_seen": "2026-08-28T18:51:17.312Z"
@@ -444,7 +444,7 @@
             "open_issues": 1,
             "owner": "pedrohcgs",
             "repo": "claude-code-my-workflow",
-            "stars": 1756,
+            "stars": 1758,
             "topics": [
               "academic-writing",
               "agent-skills",
@@ -479,7 +479,7 @@
             "open_issues": 18,
             "owner": "scunning1975",
             "repo": "MixtapeTools",
-            "stars": 493,
+            "stars": 494,
             "topics": []
           },
           "first_seen": "2026-08-28T18:51:17.312Z"
@@ -563,7 +563,7 @@
             "open_issues": 2,
             "owner": "DAAF-Contribution-Community",
             "repo": "daaf",
-            "stars": 243,
+            "stars": 244,
             "topics": []
           },
           "first_seen": "2026-08-28T18:51:17.312Z"
@@ -711,11 +711,11 @@
             "id": 1167300963,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T14:19:44Z",
-            "open_issues": 57,
+            "last_commit": "2026-12-02T15:59:03Z",
+            "open_issues": 56,
             "owner": "Imbad0202",
             "repo": "academic-research-skills",
-            "stars": 59303,
+            "stars": 59469,
             "topics": [
               "academic-pipeline",
               "academic-writing",
@@ -819,7 +819,7 @@
             "open_issues": 1,
             "owner": "maxwell2732",
             "repo": "paper-replicate-agent-demo",
-            "stars": 142,
+            "stars": 143,
             "topics": []
           },
           "first_seen": "2026-08-28T18:51:17.312Z"
@@ -905,7 +905,7 @@
             "open_issues": 6,
             "owner": "dylantmoore",
             "repo": "stata-skill",
-            "stars": 312,
+            "stars": 311,
             "topics": []
           },
           "first_seen": "2026-08-28T18:51:17.312Z"
@@ -926,7 +926,7 @@
             "open_issues": 0,
             "owner": "Galaxy-Dawn",
             "repo": "claude-scholar",
-            "stars": 6136,
+            "stars": 6141,
             "topics": [
               "academic-research",
               "ai-agents",
@@ -981,7 +981,7 @@
             "open_issues": 0,
             "owner": "bahayonghang",
             "repo": "academic-writing-skills",
-            "stars": 576,
+            "stars": 582,
             "topics": [
               "academic",
               "latex",
@@ -1069,7 +1069,7 @@
             "open_issues": 6,
             "owner": "vincentarelbundock",
             "repo": "marginaleffects",
-            "stars": 657,
+            "stars": 659,
             "topics": []
           },
           "first_seen": "2026-08-28T18:51:17.312Z"
@@ -1086,11 +1086,11 @@
             "id": 568100553,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T22:43:13Z",
-            "open_issues": 266,
+            "last_commit": "2026-12-02T22:12:52Z",
+            "open_issues": 244,
             "owner": "py-econometrics",
             "repo": "pyfixest",
-            "stars": 371,
+            "stars": 372,
             "topics": [
               "econometrics",
               "fixed-effects",
@@ -1111,7 +1111,7 @@
             "id": 961124497,
             "language": "R",
             "license": null,
-            "last_commit": "2026-12-01T20:18:53Z",
+            "last_commit": "2026-12-03T02:24:22Z",
             "open_issues": 6,
             "owner": "sticerd-eee",
             "repo": "sewage",
@@ -1132,11 +1132,11 @@
             "id": 1177608268,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T10:54:03Z",
-            "open_issues": 78,
+            "last_commit": "2026-12-02T05:04:44Z",
+            "open_issues": 74,
             "owner": "wanshuiyin",
             "repo": "Auto-claude-code-research-in-sleep",
-            "stars": 20271,
+            "stars": 20353,
             "topics": [
               "ai-research",
               "ai-tools",
@@ -1178,7 +1178,7 @@
             "open_issues": 0,
             "owner": "wentorai",
             "repo": "research-plugins",
-            "stars": 324,
+            "stars": 326,
             "topics": []
           },
           "first_seen": "2026-08-28T18:51:17.312Z"
@@ -1199,7 +1199,7 @@
             "open_issues": 0,
             "owner": "matsuikentaro1",
             "repo": "humanizer_academic",
-            "stars": 324,
+            "stars": 326,
             "topics": []
           },
           "first_seen": "2026-08-28T18:51:17.312Z"
@@ -1220,7 +1220,7 @@
             "open_issues": 4,
             "owner": "stephenturner",
             "repo": "skill-deslop",
-            "stars": 451,
+            "stars": 452,
             "topics": []
           },
           "first_seen": "2026-08-28T18:51:17.312Z"
@@ -1241,7 +1241,7 @@
             "open_issues": 59,
             "owner": "hardikpandya",
             "repo": "stop-slop",
-            "stars": 19368,
+            "stars": 19402,
             "topics": []
           },
           "first_seen": "2026-08-28T18:51:17.312Z"
@@ -1258,11 +1258,11 @@
             "id": 1174224707,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T02:24:39Z",
-            "open_issues": 35,
+            "last_commit": "2026-12-02T19:43:44Z",
+            "open_issues": 32,
             "owner": "conorbronsdon",
             "repo": "avoid-ai-writing",
-            "stars": 6481,
+            "stars": 6503,
             "topics": [
               "ai-writing",
               "claude",
@@ -1291,7 +1291,7 @@
             "open_issues": 2,
             "owner": "swaylq",
             "repo": "humanize-chinese",
-            "stars": 33,
+            "stars": 34,
             "topics": [
               "agent-skills",
               "ai-detection",
@@ -1324,16 +1324,16 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Agent skills that help you publish in the AER faster — identification-first empirics, AEA-compliant replication, Keith-Head intros, R&R rebuttals for AER / AER:Insights / AEJ. | 助你更快发表 AER 论文的 agent skill 栈：识别优先实证、AEA 合规复现、Keith Head 式引言、R&R 审稿回复，覆盖选题到投稿全流程。",
+            "description": "Agent skills for manuscripts aimed at AER / AER:Insights / AEJ: identification-first empirics, AEA-compliant replication packages, Keith-Head intros, a simulated referee pass, R&R responses. | 面向 AER / AER:Insights / AEJ 稿件的 agent skill 栈：识别优先实证、AEA 合规复现包、Keith Head 式引言、模拟审稿、R&R 回复。",
             "homepage": null,
             "id": 1248751622,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-07-15T17:56:09Z",
+            "last_commit": "2026-12-02T08:22:59Z",
             "open_issues": 0,
             "owner": "brycewang-stanford",
             "repo": "AER-Skills",
-            "stars": 62,
+            "stars": 63,
             "topics": [
               "academic-writing",
               "aej",
@@ -1439,11 +1439,11 @@
             "id": 1139217934,
             "language": "Markdown",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T12:34:29Z",
+            "last_commit": "2026-12-02T14:35:38Z",
             "open_issues": 0,
             "owner": "scdenney",
             "repo": "open-science-skills",
-            "stars": 72,
+            "stars": 73,
             "topics": [
               "anthropic",
               "claude-code",
@@ -1503,7 +1503,7 @@
             "open_issues": 0,
             "owner": "hanlulong",
             "repo": "econ-writing-skill",
-            "stars": 763,
+            "stars": 769,
             "topics": [
               "academic-writing",
               "agent-skills",
@@ -1529,11 +1529,11 @@
             "id": 581872397,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T23:36:04Z",
-            "open_issues": 20,
+            "last_commit": "2026-12-03T02:14:59Z",
+            "open_issues": 22,
             "owner": "dgunning",
             "repo": "edgartools",
-            "stars": 2898,
+            "stars": 2902,
             "topics": [
               "10-k",
               "10-q",
@@ -1759,16 +1759,16 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "经管/社科实证论文 · 从一句话 idea 到可投稿全文的 AI 全流程总编排器 — an end-to-end meta-orchestrator that turns a research idea into a submission-ready empirical paper.",
+            "description": "经管/社科实证论文的 AI 流程编排器：Stage 0–9 协议、两道质量闸门、复现包从第一天开始 | A staged workflow orchestrator for empirical papers: from research idea to a draft with quality gates and a replication package.",
             "homepage": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
             "id": 1274910871,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-10-23T05:54:05Z",
+            "last_commit": "2026-12-02T08:23:02Z",
             "open_issues": 1,
             "owner": "brycewang-stanford",
             "repo": "Paper-WorkFlow",
-            "stars": 57,
+            "stars": 58,
             "topics": [
               "academic-writing",
               "agent-skills",
@@ -1778,7 +1778,8 @@
               "empirical-research",
               "paper-pipeline",
               "research-workflow",
-              "social-science"
+              "social-science",
+              "statspai"
             ]
           },
           "first_seen": "2026-08-28T18:51:17.312Z"
@@ -1799,7 +1800,7 @@
             "open_issues": 7,
             "owner": "brycewang-stanford",
             "repo": "lit-review-agent-tools",
-            "stars": 63,
+            "stars": 64,
             "topics": [
               "academic-research",
               "ai-agents",
@@ -1828,45 +1829,137 @@
           "repo_info": {
             "archived": false,
             "description": "How fast can a coding agent p-hack? Measured: on known-zero data, realistic searches manufacture p<.05 on 33-97% of null draws, in ~1 second each. Instrumented specification-search engine + 11 Claude Code skills for econometric designs; every search leaves a verifiable ledger and an honest p-value. Research and teaching use only.",
-            "homepage": null,
+            "homepage": "https://pypi.org/project/phack/",
             "id": 1356285170,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-09-07T09:42:48Z",
+            "last_commit": "2026-12-02T16:50:29Z",
             "open_issues": 0,
             "owner": "brycewang-stanford",
             "repo": "p-hacking-skills",
             "stars": 10,
             "topics": [
               "agent-evaluation",
+              "agent-skills",
               "econometrics",
               "multiverse-analysis",
               "p-hacking",
               "reproducibility",
               "research-integrity",
-              "specification-curve"
+              "specification-curve",
+              "statspai"
             ]
           },
           "first_seen": "2026-09-26T11:35:14.107Z"
         }
       ],
       "title": "🧰 78 个核心 Skills 合集一览（，编号连续无空缺）"
+    },
+    {
+      "description": null,
+      "items": [
+        {
+          "node_type": "item",
+          "title": "Library. StatsPAI",
+          "description": "(causal inference and econometrics in Python, checked against R and Stata)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "StatsPAI is an Agent-native Python library for causal inference and applied econometrics — unified API, broad cross-method coverage, structured result objects, machine-readable schemas, Skills, an MCP server, and R/Stata parity validation.",
+            "homepage": "https://brycewang-stanford.github.io/StatsPAI/",
+            "id": 1026640764,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-12-02T20:34:49Z",
+            "open_issues": 0,
+            "owner": "brycewang-stanford",
+            "repo": "StatsPAI",
+            "stars": 395,
+            "topics": [
+              "agent-native",
+              "ai-agents",
+              "causal-discovery",
+              "causal-inference",
+              "difference-in-differences",
+              "double-machine-learning",
+              "econometrics",
+              "instrumental-variables",
+              "llm",
+              "mcp",
+              "panel-data",
+              "policy-evaluation",
+              "python",
+              "regression-discontinuity",
+              "rstats",
+              "stata",
+              "statistics",
+              "statspai",
+              "synthetic-control",
+              "treatment-effects"
+            ]
+          },
+          "first_seen": "2026-08-28T18:51:17.312Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Tools and evidence. stata-code",
+          "description": "(lets coding agents, Jupyter and VS Code drive Stata) · statspai-book (online book, in progress) · awesome-econometric-books-with-code (twelve textbooks redone in Python, checked against Stata) · p-hacking-skills (measures specification search by coding agents)",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Agent-native Stata bridge for empirical research — run DiD/IV/RDD and publication-ready tables from Claude Code, Jupyter, or VS Code on one token-economy result schema, with StatsPAI cross-validation. | 面向实证研究的智能体 Stata 桥接器——在 Claude Code、Jupyter、VS Code 中用一套省 token 的结果格式跑 DiD/IV/RDD 与出版级表格，并支持 StatsPAI 跨栈交叉验证。",
+            "homepage": "https://pypi.org/project/stata-code/",
+            "id": 1225026146,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-12-02T07:54:13Z",
+            "open_issues": 0,
+            "owner": "brycewang-stanford",
+            "repo": "stata-code",
+            "stars": 65,
+            "topics": [
+              "ai-agents",
+              "anthropic",
+              "claude",
+              "data-analysis",
+              "data-science",
+              "econometrics",
+              "jupyter",
+              "llm",
+              "mcp",
+              "mcp-server",
+              "model-context-protocol",
+              "python",
+              "regression",
+              "reproducible-research",
+              "stata",
+              "stata-mcp",
+              "statistical-computing",
+              "statistics",
+              "statspai",
+              "vscode-extension"
+            ]
+          },
+          "first_seen": "2026-12-03T07:54:10.007Z"
+        }
+      ],
+      "title": "StatsPAI ecosystem"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T03:09:46.413Z",
+    "last_updated": "2026-12-03T07:54:10.007Z",
     "original_repository_info": {
       "archived": false,
-      "description": "🔬 A curated collection of 23,000+ agent skills for empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖8大社会科学学科的实证研究。CoPaper.AI 20分钟完成一篇可复现的规范实证论文，并支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP.",
+      "description": "🔬 A curated collection of 23,000+ agent skills for reproducible empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖 8 大社会科学学科的可复现实证研究，支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP, the team behind StatsPAI.",
       "homepage": "https://copaper.ai",
       "id": 1200204014,
       "language": "Stata",
       "license": "NOASSERTION",
-      "last_commit": "2026-11-30T16:20:16Z",
-      "open_issues": 4,
+      "last_commit": "2026-12-02T08:01:40Z",
+      "open_issues": 3,
       "owner": "brycewang-stanford",
       "repo": "Auto-Empirical-Research-Skills",
-      "stars": 5376,
+      "stars": 5417,
       "topics": [
         "academic-research",
         "agent-skills",
@@ -1884,10 +1977,11 @@
         "reproducible-research",
         "skills-library",
         "social-science",
-        "sociology"
+        "sociology",
+        "statspai"
       ]
     },
-    "original_repository_sha": "ad6207e0b81fa91695fe1fbe5260efcadb747325",
+    "original_repository_sha": "799e12bebb67c3dd25a1d4488bf05f23957e84bf",
     "enhanced_repository": "enhansome/enhansome-Auto-Empirical-Research-Skills",
     "enhanced_repository_description": null,
     "title": "Awesome Auto-Empirical Research Skills (AERS) with stars"
